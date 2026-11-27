@@ -9,6 +9,12 @@
     ":automergeMinor"
   ],
   "minimumReleaseAge": "7 days",
-  "rangeStrategy": "bump",
-  "platformAutomerge": false
+  "platformAutomerge": false,
+  "packageRules": [
+    {
+      "description": "npm は範囲内の更新でも範囲の下限を上げる（GitHub Actions の node-version 等は固定しない）",
+      "matchManagers": ["npm"],
+      "rangeStrategy": "bump"
+    }
+  ]
 }
