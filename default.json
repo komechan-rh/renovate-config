@@ -9,5 +9,6 @@
     ":automergeMinor"
   ],
   "minimumReleaseAge": "7 days",
+  "rangeStrategy": "bump",
   "platformAutomerge": false
 }

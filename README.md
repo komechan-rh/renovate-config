@@ -19,6 +19,7 @@ Mend Renovate app は、オンボーディング時に同じアカウント直�
 | `:timezone(Asia/Tokyo)` + `schedule:earlyMondays` | 日本時間の月曜 0〜4 時にだけ更新 PR を作る |
 | `group:allNonMajor` | minor / patch の更新を1つの PR にまとめる。major は依存ごとに個別の PR |
 | `:automergeMinor` | minor / patch は、すべてのステータスチェックが通ったら自動マージする。major は手動 |
+| `rangeStrategy: bump` | 新しいバージョンが既存の範囲内でも、範囲の下限を上げる（例: `^1.0.0` → `^1.1.0`）。lockfile だけでなく `package.json` や pnpm の catalog の表記も最新に揃える |
 | `minimumReleaseAge: 7 days` | 公開から7日経っていないバージョンは自動マージしない（問題のあるリリースや取り下げを踏みにくくする） |
 | `platformAutomerge: false` | GitHub のネイティブ auto-merge は使わず、Renovate 自身がチェック通過を確認してからマージする。ブランチ保護を設定していないリポジトリでも、テスト前にマージされない |
 
