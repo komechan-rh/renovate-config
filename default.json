@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "komechan-rh の全リポジトリで共有する Renovate 設定",
+  "extends": [
+    "config:recommended",
+    ":timezone(Asia/Tokyo)",
+    "schedule:earlyMondays",
+    "group:allNonMajor",
+    ":automergeMinor"
+  ],
+  "minimumReleaseAge": "7 days",
+  "platformAutomerge": false
+}
